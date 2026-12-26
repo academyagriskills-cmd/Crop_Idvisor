@@ -1,6 +1,8 @@
 import { useAuth } from "@/_core/hooks/useAuth";
 import LearnerLoading from "@/components/LearnerLoading";
 import FieldInquiryStudioCard from "@/components/FieldInquiryStudioCard";
+import InteractiveLesson from "@/components/InteractiveLesson";
+import { interactiveLessonByModuleId } from "@shared/interactiveLessons";
 import TrainingShell from "@/components/TrainingShell";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
@@ -74,6 +76,7 @@ export default function Course() {
   const activeComplete = overview?.completedLessonIds.includes(activeLesson.id) ?? false;
   const allLessonsComplete = module.lessons.every(lesson => overview?.completedLessonIds.includes(lesson.id));
   const assessmentReady = overview?.availableAssessmentIds.includes(module.assessment.id) ?? false;
+  const interactiveLesson = interactiveLessonByModuleId[module.id];
   const fieldBrief = documentModuleFieldBriefs[module.id];
   const fieldRecord = fieldRecordByModuleId[module.id];
   const scenario = appliedScenarioByModuleId[module.id];
@@ -179,7 +182,8 @@ export default function Course() {
               <div className="mt-8 rounded-2xl border border-[#eadfc7] bg-[#fffaf0] p-5"><div className="flex gap-3"><LockKeyhole className="mt-0.5 h-4 w-4 shrink-0 text-[#a57934]" /><div><p className="text-sm font-bold text-[#6c4d20]">This lesson is not yet open</p><p className="mt-1 text-xs leading-5 text-[#88683b]">Complete the prior requirement in the pathway before returning to this lesson.</p></div></div></div>
             ) : (
               <div className="mt-9 space-y-8">
-                {activeLesson.sections.map((section, index) => (
+                {interactiveLesson && <InteractiveLesson lesson={interactiveLesson} />}
+                {!interactiveLesson && activeLesson.sections.map((section, index) => (
                   <section key={section.heading} className="max-w-3xl">
                     <p className="text-[10px] font-bold uppercase tracking-[0.18em] text-[#7a8d78]">{String(index + 1).padStart(2, "0")}</p>
                     <h3 className="mt-2 font-serif text-2xl font-semibold tracking-[-0.035em] text-[#2b3e31]">{section.heading}</h3>
