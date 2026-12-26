@@ -1,0 +1,173 @@
+# Project TODO
+
+- [x] Define the crop-advisor curriculum, module gates, assessment rubric, and certification criteria.
+- [x] Create course, lesson, assessment, enrollment, progress, attempt, and certificate database models.
+- [x] Implement learner APIs for dashboard status, lesson completion, assessment scoring, and certificate issuance.
+- [x] Implement an owner alert when a learner earns certification.
+- [x] Build an elegant learner dashboard showing enrolled modules, overall progress, and the next required activity.
+- [x] Build structured crop-advisory lesson pages with clear course and lesson navigation.
+- [x] Enforce progression gates so later modules and final certification remain locked until prerequisites are passed.
+- [x] Build scored module assessments with immediate feedback and unambiguous pass/fail outcomes.
+- [x] Build a downloadable agriculture-branded digital certificate for qualified learners.
+- [x] Add accessible agriculture-focused visual design, responsive layouts, and meaningful empty/loading states.
+- [x] Add Vitest coverage for assessment, progression, and certificate rules.
+- [x] Verify the complete learner journey, review visual output, and save a final project checkpoint.
+- [x] Add persisted course, module, lesson, and assessment models to support future document-driven curriculum updates.
+- [x] Add explicit learning-record loading states across dashboard, lesson, assessment, and credential routes.
+- [x] Add unit coverage for final-pass-only certificate issuance and single-event owner notification rules.
+- [x] Analyse REVISED_ECN-001.Importance of Planning in Vegetable Production and integrate its source-grounded course module, assessments, progression, and design documentation.
+- [x] Fix the Vite preview WebSocket connection failure reported on the managed development URL and verify HMR connectivity.
+- [x] Verify managed-preview and local HMR end-to-end with a safe frontend hot update, then retain only a configuration that supports both paths.
+- [x] Document that the sandbox-only localhost capture may reconnect during restarts, while the public managed-preview HMR route is the supported learner-facing path and passed the hot-update check.
+- [x] Replace the unconditional secure HMR target with an origin-aware configuration and prove hot updates on both managed-preview and local development paths without new WebSocket errors.
+- [x] Analyse REVISED_ECN-002.Cost Planning and Decision Making in Vegetable Production and integrate its source-grounded module, assessments, progression, and design documentation.
+- [x] Analyse REVISED_ECN-003.Choosing a Crop and a Variety to Plant and integrate its source-grounded module, assessments, progression, and design documentation.
+- [x] Restore stable Vite preview updates for learner routes after detecting failed HMR reloads and transient managed-preview WebSocket errors during validation.
+- [x] Eliminate the remaining managed-preview Vite WebSocket failure and verify a fresh learner-route preview without reload or connection errors.
+- [x] Analyse REVISED_ENV-001.Overview of Factors Affecting Crop Yield and integrate its source-grounded module, assessments, progression, and design documentation.
+- [x] Analyse REVISED_ENV-002.Climatic Factors Affecting Crop Yield and integrate its source-grounded module, assessments, progression, and design documentation.
+- [x] Analyse REVISED_ENV-003.Topographic Factors Affecting Crop Yield and integrate its source-grounded module, assessments, progression, and design documentation.
+- [x] Analyse REVISED_ENV-004.Edaphic Soil Factor and integrate its source-grounded module, assessments, progression, and design documentation.
+- [x] Analyse REVISED_ENV-005.Soil Degradation and Management and integrate its source-grounded module, assessments, progression, and design documentation.
+- [x] Analyse REVISED_ENV-006.Nutrients Required in Plant Nutrition and integrate its source-grounded module, assessments, progression, and design documentation.
+- [x] Analyse REVISED_ENV-007.Nutrient Management and integrate its source-grounded module, assessments, progression, and design documentation.
+- [x] Analyse REVISED_ENV-008.Acid Soil Causes and Management and integrate its source-grounded module, assessments, progression, and design documentation.
+- [x] Analyse REVISED_ENV-009.How to Promote Soil Health and integrate its source-grounded module, assessments, progression, and design documentation.
+- [x] Analyse REVISED_ENV-010.How to Collect Soil Sample for Soil Test and integrate its source-grounded module, assessments, progression, and design documentation.
+- [x] Analyse REVISED_PRD-001.Nursery for Vegetable Production and integrate its source-grounded module, assessments, progression, and design documentation.
+- [x] Analyse REVISED_PRD-002.Open Field Seedling Production and integrate its source-grounded module, assessments, progression, and design documentation.
+- [x] Analyse REVISED_PRD-003.Protective and Cellular Seedling Production and integrate its source-grounded module, assessments, progression, and design documentation.
+- [x] Analyse REVISED_PRD-004.Seedling Production Planning and integrate its source-grounded module, assessments, progression, and design documentation.
+- [x] Analyse REVISED_PRD-005.Field Preparation, Mulching, Trellising and integrate its source-grounded module, assessments, progression, and design documentation.
+- [x] Analyse REVISED_PRD-006.Transplanting and integrate its source-grounded module, assessments, progression, and design documentation.
+- [x] Analyse REVISED_PRD-007.Water Management and integrate its source-grounded module, assessments, progression, and design documentation.
+- [x] Analyse REVISED_PRD-008.Irrigation Systems and integrate its source-grounded module, assessments, progression, and design documentation.
+- [x] Analyse REVISED_PRD-009.Drip Irrigation System and integrate its source-grounded module, assessments, progression, and design documentation.
+- [x] Analyse REVISED_PRD-010.Fertilization of Vegetables and integrate its source-grounded module, assessments, progression, and design documentation.
+- [x] Analyse REVISED_PRD-011.Field Care and Maintenance of Vegetable Crops and integrate its source-grounded module, assessments, progression, and design documentation.
+- [x] Analyse REVISED_PRD-012.Harvesting and Post-Harvest Handling and integrate its source-grounded module, assessments, progression, and design documentation.
+- [x] Analyse REVISED_PRT-001.Field Diagnosis in Vegetable Crops and integrate its source-grounded module, assessments, progression, and design documentation.
+- [x] Analyse REVISED_PRT-002.Disease Identification and Management and integrate its source-grounded module, assessments, progression, and design documentation.
+- [x] Analyse REVISED_PRT-003.Insect Pests and Mites Identification and Management and integrate its source-grounded module, assessments, progression, and design documentation.
+- [x] Analyse REVISED_PRT-004.Integrated Pest Management and integrate its source-grounded module, assessments, progression, and design documentation.
+- [x] Analyse REVISED_PRT-005.Responsible Use of Pesticides and integrate its source-grounded module, assessments, progression, and design documentation.
+- [x] Analyse REVISED_PRT-006.Weed Management and integrate its source-grounded module, assessments, progression, and design documentation.
+- [x] Audit and upgrade Modules 04–34 against their source documents for stronger instructional depth, applied practice, assessment alignment, progression consistency, and LMS-ready documentation.
+- [x] Validate applied assessment alignment for Modules 04–34 and the corresponding final competencies.
+- [x] Save a validated checkpoint for the full Modules 04–34 curriculum-upgrade pass.
+- [x] Define and regression-test semantic source-theme alignment between every Module 04–34 assessment and its corresponding final competency.
+- [x] Build a learner dashboard view that tracks lesson completion and assessment scores across all 31 upgraded document-derived modules.
+- [x] Add failed-overview retry handling and authenticated-state validation to the learner-progress dashboard.
+- [x] Defer signed-in learner-progress dashboard validation at the user's request; re-open when authenticated testing is requested.
+- [x] Generate and integrate source-aligned instructional visuals for Modules 01–10 with accessible descriptions and learner-route validation.
+- [x] Add resilient fallback handling for failed Module 01–10 instructional image assets.
+- [x] Confirm and document all ten final instructional visuals as live learner-route images after fallback integration.
+- [x] Verify every Module 01–10 route after fallback integration and record final asset availability per module.
+- [x] Cancelled at the user's request: Module 11–20 instructional image generation will not be completed in this scope.
+- [x] Review Modules 01–10 against source-grounding, instructional depth, applied practice, assessment alignment, accessibility, and visual-integration standards.
+- [x] Extend Modules 01–03 with applied field briefs, four-question checks, and semantic final-competency alignment to meet the reviewed standards.
+- [x] Review Modules 11–20 against source-grounding, instructional depth, applied practice, assessment alignment, accessibility, and visual-support standards.
+- [x] Review Modules 21–31 against source-grounding, instructional depth, applied practice, assessment alignment, accessibility, and visual-support standards.
+- [x] Create and link printable water-management, fertilisation, and integrated pest-management field-record templates in their respective modules.
+- [x] Add authenticated digital entry, record management, and PDF export for the water, fertilisation, and IPM field records.
+- [x] Add explicit saved-record loading error and retry handling to the digital field-record workspace.
+- [x] Add module-aligned scenario practice with evidence-based decision feedback.
+- [x] Add targeted remediation guidance after unsuccessful module assessments.
+- [x] Add a learner dashboard for finding and comparing saved field records.
+- [x] Add side-by-side saved-field-record comparison with regression coverage.
+- [x] Add learner-controlled supervisor or peer review sharing for saved field records.
+- [x] Add offline draft recovery for digital field records.
+- [x] Add a competency portfolio combining progress, field records, scenario practice, and learner reflections.
+- [x] Expand evidence-based decision scenarios to additional high-risk crop-advisory modules.
+- [x] Add a field advisory practicum with verified visit, observation, interview, diagnosis, recommendation, and follow-up evidence.
+- [x] Add integrated capstone farm cases combining agronomy, water, nutrition, crop protection, economics, risk, and review decisions.
+- [x] Add Algeria-relevant production, seasonal, climate, market, and regulatory learning anchors with clear localisation boundaries.
+- [x] Add decision thresholds, uncertainty, referral, and escalation standards for field advisors.
+- [x] Add farm-economics, adviser communication, ethics, and digital field-method resources to the field-readiness curriculum.
+- [x] Upgrade the competency portfolio into a Field Readiness Portfolio with practical evidence and rubric-based self-review.
+- [x] Add practicum verification, interview, provisional diagnosis, and follow-up outcome evidence fields.
+- [x] Surface the Algeria-relevant local-intelligence method and localisation boundaries directly in learner-facing field-readiness content.
+- [x] Add dedicated field-readiness resources for farm economics, adviser communication, ethics, confidentiality, and digital field methods.
+- [x] Add structured criterion-level rubric self-review for practicum and capstone evidence.
+- [x] Audit the current curriculum against all uploaded agricultural training files and identify source-grounded content gaps for field-ready graduates.
+- [x] Add six source-grounded Field Measurement and Decision Cards for soil sampling, root-zone moisture, drip uniformity, water-quality screening, nutrient-plan checks, and sprayer pre-use/calibration.
+- [x] Add a source-grounded Nursery-to-Stand Quality Pack covering seedling batch, hygiene, hardening, transplant acceptance, stand-count, early-loss, and follow-up routines.
+- [x] Add a source-grounded Pesticide Incident Drill covering stop-work, exposure and water protection, area control, label-led response, incident documentation, and current-channel referral or reporting.
+- [x] Add a source-grounded Quantified Scouting Protocol for consistent sampling, field-pattern evidence, incidence/severity reasoning, beneficial-organism observation, decision rationale, follow-up, and referral.
+- [x] Add a printable Quantified Scouting Sheet with sampling, observation, incidence/severity, beneficial, field-pattern, decision, recheck, and referral evidence fields.
+- [x] Add a source-grounded crop-diagnosis photo annotation exercise with visual-evidence prompts, uncertainty, safe-next-step feedback, and module links.
+- [x] Add secure supervisor review, written feedback, and learner-visible status for completed crop-diagnosis annotation reasoning without changing formal progression gates.
+- [x] Add private dashboard review-status indicators and in-app notifications for supervisor feedback or revision requests, with learner-controlled read state and no impact on formal gates.
+- [x] Preserve latest supervisor-review ordering when learner read state changes, rather than sorting by notification-read updates.
+- [x] Add explicit loading, error, and retry handling for private dashboard annotation-notification data.
+- [x] Add regression coverage for stable review ordering and notification read-state safeguards.
+- [x] Add read-state-specific regression coverage proving feedbackReadAt changes cannot affect latest-review notification ordering.
+- [x] Add regression coverage for the owner-scoped unread-feedback read mutation path.
+- [x] Add database-filter regression coverage proving only unread feedback rows are marked read, excluding already-read and feedback-less review rows.
+- [x] Add an actual database-query regression test for owner-scoped unread-feedback filtering in the mark-read helper.
+- [x] Audit all course modules for competency-based alignment and define a source-grounded field-competency framework with observable performance, evidence, proficiency criteria, remediation, and non-prescriptive safety boundaries.
+- [x] Add a secure supervisor competency-scoring workflow for every module using Prepare, Perform, and Review and refer evidence, written feedback, learner-visible status, and unchanged formal progression rules.
+- [x] Add personalised remediation, an eight-domain competency transcript, competency-score alerts, expanded field simulations, an integrated evidence library, supervisor calibration guidance, and in-app spaced review prompts without altering formal progression, certification, privacy, or crop-safety boundaries.
+- [x] Add optional learner-owned photo evidence to competency submissions, with bounded image upload, secure ownership checks, and supervisor-only review access.
+- [x] Add private scorecard-linked learner reflection prompts for observation, revised action, and next evidence, with supervisor context access and no effect on formal progression.
+- [x] Display scorecard-linked learner reflections in the administrator competency review workspace using the protected supervisor reflection procedure.
+- [x] Add regression and visual validation for administrator reflection context while preserving non-admin denial.
+- [x] Add explicit loading, error, empty, and retry handling for protected supervisor scorecard-reflection context.
+- [x] Add regression coverage for supervisor reflection-context state mapping, including protected-query failure handling.
+- [x] Validate supervisor reflection content and non-admin supervisor-workspace denial without fabricating learner evidence.
+- [x] Add integration-style regression coverage for a protected supervisor reflection-query failure and retry state in the workspace flow.
+- [x] Add safe fixture-based visual validation of rendered supervisor reflection content and a non-admin supervisor-workspace denial state.
+- [x] Add a workspace-level fixture regression proving protected supervisor reflection-query failure renders retry UI rather than the empty reflection state.
+- [x] Add a private before-and-after competency evidence comparison for revision requests, linking original and revised learner evidence, supervisor feedback, reflections, and authorised photo evidence without affecting formal gates.
+- [x] Add a protected timed-quiz flow with visible remaining time, server-validated expiry, and unchanged 80% assessment and progression rules.
+- [x] Add administrator-only persisted custom time-limit settings for individual module assessments, with learner sessions using the configured values.
+- [x] Develop a distinctive, source-grounded field-learning layer across the curriculum using trusted agricultural and competency-based references without changing formal progression or safety boundaries.
+- [x] Add learner-controlled paired peer review for Field Inquiry decisions, with private share links, structured feedback prompts, one-review safeguards, and no effect on formal progression.
+- [x] Add learner-owned reflections linked to completed Field Inquiry peer feedback, covering learning taken, revised action, and next evidence without affecting formal progression.
+- [x] Generate and integrate source-aligned instructional visuals for Modules 11–20 with accessible descriptions, safety boundaries, and learner-route validation.
+- [x] Add adaptive practice pathways and richer branching field cases without changing the 80% formal assessment or sequential progression rules.
+- [x] Add printable low-bandwidth field-card packs and expanded supervisor calibration resources for evidence-based field practice.
+- [x] Add French and Arabic plain-language learner support, translated visual captions, and accessibility controls for reading and audio support.
+- [x] Add a voluntary capstone case-conference guide that connects field evidence, communication, economics, and referral decisions without becoming a formal gate.
+- [x] Add an administrator-managed facilitator case-conference booking board with private learner reservations, capacity safeguards, cancellation, and no effect on formal progression.
+- [x] Add optional facilitator notes and secure preparation materials to conference slots, visible only to reserving learners and authorised facilitators.
+- [x] Add a non-gating fertilisation planning lab with learner-entered crop requirements, calendar drafting, and dose calculations tied to soil-test, label, and local-authority verification.
+- [x] Pause the quota-limited remaining instructional visuals for Modules 27–34 at the user's request; Modules 21–26 visuals are integrated and the remaining set may resume when generation is available.
+- [x] Produce and prioritise an expert module-by-module blueprint for the next crop-advisor content upgrades.
+- [x] Implement a researched Module 3 Crop-Walk Evidence Lab for structured observation, comparison, uncertainty, and referral practice.
+- [x] Implement a researched Module 16 soil-sampling quality audit for representative zones, clean handling, traceability, and laboratory referral practice.
+- [x] Implement a researched Module 23 root-zone water and air decision lab for comparative observation, uncertainty, and safe recheck or referral practice.
+- [x] Implement a researched Module 25 drip-uniformity investigation lab for source-to-far-end comparison, maintenance evidence, and safe referral practice.
+- [x] Implement a researched Module 29 differential field-diagnosis evidence board for competing explanations, evidence checks, and safe referral practice.
+- [x] Implement a researched Module 30 disease-investigation evidence lab for observation, confirmation limits, and authorised diagnostic referral practice.
+- [x] Complete the planned one-at-a-time, source-aligned content enhancement programme across all modules while preserving evidence-first and non-gating safety boundaries.
+- [x] Implement a researched Module 31 pest-and-mite observation evidence lab with threshold-free monitoring and authorised referral boundaries.
+- [x] Implement a researched Module 31 pest-and-mite observation evidence lab with threshold-free monitoring and authorised referral boundaries.
+- [x] Implement a researched Module 32 IPM decision exercise connecting prevention, monitoring evidence, non-chemical options, and authorised escalation boundaries.
+- [x] Implement a researched Module 33 pesticide-use readiness exercise focused on label verification, risk boundaries, and authorised escalation without operational instructions.
+- [x] Implement a researched Module 34 integrated weed-observation exercise connecting field pattern, prevention context, evidence limits, and authorised escalation.
+- [x] Implement a researched Module 27 field-care maintenance evidence exercise for routine observation, prioritisation, and safe escalation practice.
+- [x] Implement a researched Module 28 harvest-quality evidence exercise for maturity observation, handling-risk recognition, traceability, and safe referral practice.
+- [x] Implement a researched Module 21 field-layout evidence exercise for field preparation, mulch and trellis context, readiness checks, and safe escalation practice.
+- [x] Add reusable voluntary interactive checklists and visual progress tracking to the field-exercise interfaces without altering formal learning progression.
+- [x] Extend the reusable voluntary checklist and visual progress component to every remaining field-exercise interface.
+- [x] Create a learner completion-summary dashboard for module progress, formal assessment status, and voluntary field-exercise completion.
+- [x] Persist voluntary field-exercise progress per authenticated learner for secure cross-device completion summaries without changing formal progression.
+- [x] Enable learner-controlled selection and sharing of voluntary exercise summaries with authorised facilitators without affecting formal progression.
+- [x] Add facilitator acknowledgement and learner-visible reviewed status badges for voluntarily shared exercise summaries without affecting formal progression.
+- [x] Display an unread reviewed-summary count on the learner dashboard and save learner-owned read state without affecting formal progression.
+- [x] Generate and integrate source-aligned instructional visuals for the remaining Modules 27–34 with accessible descriptions, safe imagery, and learner-route validation.
+- [x] Audit all 34 module instructional-image loads and regenerate or remap only confirmed failures with accessible safe replacements.
+- [x] Verify original failed module-image generation jobs and ensure every active module mapping uses a successfully generated replacement.
+- [x] Verify the original generation status and active image mappings for Modules 22–27, regenerating only any failed active asset.
+- [x] Expand Module 1 advisory-practice learning content with competency-based, evidence-first applied learning while preserving formal progression safeguards.
+- [x] Expand Module 2 soil-and-nutrition learning content with a competency-based root-zone evidence sequence while preserving formal progression safeguards.
+- [x] Expand Module 3 with a repeatable crop-walk evidence sequence while preserving formal progression safeguards.
+- [x] Add a printable root-zone comparison record that learners can use in the field without prescribing irrigation or nutrient action.
+- [x] Add a short non-prescriptive scenario on conflicting soil and crop evidence to test learner interpretation.
+- [x] Expand Module 4 with a farm-context planning sequence while preserving formal progression safeguards.
+- [x] Add a crop-walk map sketch field to the printable root-zone comparison record for clearer field notes.
+- [x] Add a short non-prescriptive scenario on recognising evidence gaps before crop selection.
+- [x] Expand Module 5 with a cost-and-uncertainty planning sequence while preserving formal progression safeguards.
+- [x] Add a printable input and source quote-comparison worksheet for learner field-record use without endorsing vendors or inputs.
+- [x] Add a short non-prescriptive scenario on revising a plan when projected costs exceed evidence-backed returns.
